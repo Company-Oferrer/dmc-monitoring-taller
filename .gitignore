@@ -1,0 +1,59 @@
+# Archivos de estado de Terraform
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Archivos de lock
+.terraform.lock.hcl
+
+# Directorio de plugins y módulos de Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Archivos de plan
+*.tfplan
+*.tfplan.json
+
+# Archivos de variables (pueden contener secretos)
+*.tfvars
+*.tfvars.json
+
+# Archivos de override
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Archivos de configuración local
+.terraformrc
+terraform.rc
+
+# Logs de crash
+crash.log
+crash.*.log
+
+# Archivos de bloqueo
+.terraform.tfstate.lock.info
+
+# Archivos del sistema operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Archivos del editor
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.iml
+
+# Archivos temporales
+*.tmp
+*.bak
+*.log
+
